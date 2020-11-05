@@ -1,1 +1,1 @@
-Welcome to the UziScript wiki!
+Welcome to the PhysicalBits wiki!
