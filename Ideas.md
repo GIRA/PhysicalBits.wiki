@@ -6,7 +6,7 @@ Also, if you're interested in contributing some code to the project this would b
 
 ### Extensible VM
 
-This would allow users to add support for any additional hardware that I don't have by extending the firmware. I'm thinking something along the lines of Firmata, where you can either use a general purpose sketch or use it as a library. I'm not sure how to implement this, though, or which extensions points should be added. At the minimum, I think the users should be able to define their own primitives. It would require some language support so I would have to change the UziScript compiler. Some of that support is already there in the form of the `prim` keyword, but I have a feeling that it won't be enough...
+This would allow users to add support for any additional hardware that I don't have by extending the firmware. I'm thinking something along the lines of Firmata, where you can either use a general purpose sketch or use it as a library. I'm not sure how to implement this, though, or which extensions points should be added. At the very least, I think the users should be able to define their own primitives. It would require some language support so I would have to change the UziScript compiler. Some of that support is already there in the form of the `prim` keyword, but I have a feeling that it won't be enough...
 
 ### Support other HW (apart from Arduino)
 
@@ -26,7 +26,17 @@ These are some ideas for how to improve the UziScript language. Some of these co
 
 ### More electronic components
 
-ACAACA LCD display, SD card, Matrix LED 8x8, DHT11 Temperature & Humidity Sensor, etc.
+It would be nice to extend the VM and language with support for more electronic components. I'm thinking: 
+
+- LCD displays
+- Matrix LED 8x8
+- DHT11 temperature and humidity sensor
+- MPU6050 accelerometer and gyroscope
+- SD card module
+- Stepper motors
+- Rotary/Optical Encoders
+
+This would be much easier if the VM was extensible, as mentioned above.
 
 ### Online editor
 
