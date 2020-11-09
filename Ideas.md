@@ -40,7 +40,13 @@ This would be much easier if the VM was extensible, as mentioned above.
 
 ### Online editor
 
-ACAACA suggested by kristiank
+As suggested by kristiank in [issue 37](https://github.com/GIRA/PhysicalBits/issues/37#issue-736647617), it would be cool to be able to publish an online version of the IDE:
+
+> Maybe it would make sense to host the latest release somewhere online? This way people could very easily get an impression of the environment, see the blocks, see the different panes and options for language etc.
+
+I think having a non-functional editor online just to let users "preview" the environment would probably be easy to implement. I just need to decouple the GUI from the middleware server and host the files using github pages, as I do now for the Physical Bits website. 
+
+However, I think it would be *really* cool to have a fully functional online editor (kind of like the [Arduino create](https://create.arduino.cc/editor)). In order to do that we could follow the same route Arduino took with their [Arduino create plugin](https://create.arduino.cc/getting-started/plugin/welcome) and ask the users to download the middleware as a separate package that the online editor will connect. I think the current "web release" will do just fine if I disable the "open-browser" option. It would be nicer if it was installed as a background service, though.
 
 ### Wireless programming 
 
