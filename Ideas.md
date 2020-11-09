@@ -68,11 +68,11 @@ ACAACA similar to thinger.io. Multiple graphs and widgets available, some kind o
 
 ### Game engine plugin
 
-ACAACA very cool idea suggested by sebasgb. Unity, maybe godot? It would be useful for making alternative controls for videogames. Or maybe cool videogames for robots? I don't know... Fun either way.
+This was a very cool idea suggested by sebasgb. We should probably target [Unity](https://unity.com/) (and maybe [godot](https://godotengine.org/)?). It would be useful for making alternative controls for videogames. Or maybe cool videogames for robots? I don't know... it would be fun either way.
 
 ### The Java issue
 
-ACAACA I don't like to depend on Java. I mean, we moved to Clojure partly because of Java but it doesn't mean I have to like it. I would like to avoid relying on the users having to install java on their own.
+I don't like to depend on Java. I mean, we moved to Clojure partly because of Java but it doesn't mean I have to like it. I would like to avoid relying on the users having to install java on their own.
 I see several options:
 
 1. ClojureScript and Node.js: This sucks as well because then we replace java with nodejs. Not really better, is it?
@@ -85,11 +85,11 @@ ACAACA
 
 ### Arduino CLI
 
-ACAACA Board detection and automatic firmware upload
+I __really__ hate having to force the users to upload the firmware manually. Now that the [Arduino CLI](https://github.com/arduino/arduino-cli) exists I think we should take advantage of it. I haven't looked into it very much but from what I could see, it would allow us to easily detect the available boards and upload the firmware automatically. I have to check the limitations and how to redistribute the tool but IMHO this is the way to go.
 
 ### Mobile app
 
-ACAACA I'm not sure about programming from your cellphone, it seems the screen would be too small for the GUI. But maybe it could work well enough in a tablet. What would be interesting, though, is to be able to *control* the devices from a cellphone/tablet. Maybe the dashboard I mentioned above could be made into a mobile app.
+I'm not sure about programming from your cellphone, it seems the screen would be too small for the GUI. But maybe it could work well enough in a tablet. What would be interesting, though, is to be able to *control* the devices from a cellphone/tablet. Maybe the dashboard I mentioned above could be made into a mobile app.
 
 ### Simulator
 
