@@ -102,3 +102,7 @@ ACAACA
 ### Advanced blocks
 
 [MakeCode](https://makecode.microbit.org/#editor) has this nice "Advanced" toolbox category that allows you to expand the available blocks by including some extra blocks. I think we could follow their lead and use this same concept to add more blocks without cluttering the toolbox. I think the mutex library could be a nice addition. Also, it would be awesome if we could extend the toolbox with some blocks libraries that users can choose to include (or even develop themselves).
+
+### Collaborative IDE
+
+Something like Google Docs, where multiple users can edit documents at the same time.
