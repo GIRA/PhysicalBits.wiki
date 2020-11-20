@@ -1,4 +1,4 @@
-This page is for long-running ideas. Feel free to add whatever you think could be interesting. Maybe features you would like to see implemented, fun projects that could be built using Physical Bits, cool experiments, I don't know...
+This page is for ideas. Feel free to add whatever you think could be interesting. Maybe features you would like to see implemented, fun projects that could be built using Physical Bits, cool experiments, I don't know...
 
 Also, if you're interested in contributing some code to the project this would be a good place to look for inspiration.
 
@@ -97,7 +97,15 @@ ACAACA
 
 ### Optimizations
 
-ACAACA 
+So right now both the compiler and VM are very naive. 
+
+The compiler, for instance, doesn't know how to emit the `TURN_ON`/`TURN_OFF` instructions that include both the *opcode* and *pin* in one byte. Instead, when compiling something like `turnOn(D13)` it will emit something like `READ_GLOBAL`, and then `PRIM_TURN_ON` (which, if I recall correctly, could occupy between 2 and 3 bytes). This is just one example, I'm sure there are other instructions that are currently ignored by the compiler and they would produce much smaller encoded programs.
+
+Another huge problem with the compiler is how it handles imported libraries. Right now, it simply parses the library code, it applies the corresponding alias to all its visible members (scripts and vars) and then it merges this AST with the original. If there are nested libraries, it will apply this process recursively. So this strategy works fine because we have the dead-code remover that will get rid of the unused scripts and vars but it's really wasteful if we import the same library twice (for instance, if we want to have two DC motors in our program). Since the import process doesn't really care it will merge the same code twice with different aliases, so we'll end up with duplicated code in our program. This is not as easy to fix as it seems, though, because the import can also statically modify the default value of any variable as well as the initial state of any task. So, even though the original code would be the same, the imported code could be different. We'll need to take that into account.
+
+The VM, on the other hand, is currently wasting a lot of memory whenever a coroutine needs to grow. The VM currently allocates space for the new coroutine size, it copies the old data to the new space, and then never frees the old space. Due to the way the allocator is implemented this is not easily fixable. I'll need to change the coroutine allocation strategy to use something like a linked list of memory blocks (I know this strategy has a name but I don't remember right now).
+
+Another thing that bothers me is the memory footprint of each script. I think there is a lot of room for improvement there as well.
 
 ### Advanced blocks
 
