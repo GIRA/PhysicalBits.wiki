@@ -114,3 +114,7 @@ Another thing that bothers me is the memory footprint of each script. I think th
 ### Collaborative IDE
 
 Something like Google Docs, where multiple users can edit documents at the same time.
+
+### Community building
+
+Building a community around the project is very important. There is a discord server for the Godot Engine that could be used as inspiration for creating our own.
