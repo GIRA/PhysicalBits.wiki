@@ -111,6 +111,8 @@ Another thing that bothers me is the memory footprint of each script. I think th
 
 [MakeCode](https://makecode.microbit.org/#editor) has this nice "Advanced" toolbox category that allows you to expand the available blocks by including some extra blocks. I think we could follow their lead and use this same concept to add more blocks without cluttering the toolbox. I think the mutex library could be a nice addition. Also, it would be awesome if we could extend the toolbox with some blocks libraries that users can choose to include (or even develop themselves).
 
+The [Snap!](https://en.wikipedia.org/wiki/Snap!_(programming_language)) blocks programming language has the wonderful concept of "build your own blocks" which resembles a sort of lambda calculi for blocks.
+
 ### Collaborative IDE
 
 Something like Google Docs, where multiple users can edit documents at the same time.
